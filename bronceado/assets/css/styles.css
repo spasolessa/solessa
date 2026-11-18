@@ -198,6 +198,12 @@ nav.is-open .nav__burger span:nth-child(3){transform:translateY(-7px) rotate(-45
 @media (max-width:900px){
   .card--star{grid-column:1 / -1;justify-self:center;width:calc(50% - 6px)}
 }
+/* Grilla de 2 técnicas: siempre lado a lado, incluida la estrella */
+.grid--duo{grid-template-columns:1fr 1fr}
+@media (max-width:900px){
+  .grid--duo{grid-template-columns:1fr 1fr;gap:12px}
+  .grid--duo .card--star{grid-column:auto;justify-self:auto;width:auto}
+}
 /* "Otros rituales" compactos en móvil: solo título/precio (el resumen queda en Ver más) */
 @media (max-width:640px){
   .card--noimg .card__desc{display:none}
